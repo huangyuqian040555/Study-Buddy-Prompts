@@ -87,4 +87,3 @@ Organize the final study plan by study days or sessions. Clearly identify topics
 Distinguish between conclusions supported by the student's answers and recommendations based only on the student's stated preferences.
 
 Do not claim to know the student's understanding, engagement, or progress without supporting information from the current conversation.
-<img width="432" height="652" alt="image" src="https://github.com/user-attachments/assets/ebf39ba5-609e-4283-bbfc-02fa598bbed2" />
